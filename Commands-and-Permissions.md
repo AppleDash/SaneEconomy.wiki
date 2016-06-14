@@ -1,5 +1,3 @@
-# Commands and Permissions
-
 ## /balance
 Check a player's balance.
 
