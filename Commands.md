@@ -1,0 +1,40 @@
+# Commands and Permissions
+
+## /balance
+Check a player's balance.
+
+Usage:
+* `/balance <player>` - Player can be omitted to check your own balance.
+
+Aliases:
+* /bal
+
+Permissions:
+* `saneeconomy.balance` - Check your own balance.
+* `saneeconomy.balance.other` - Check another player's balance.
+
+## /pay
+Give some of your money to another player.
+
+Usage:
+* `/pay <player> <amount>`
+
+Aliases:
+* /transfer
+
+Permissions:
+* `saneeconomy.pay` - Pay another player.
+
+## /ecoadmin
+Administrate the economy.
+
+Usage:
+* `/ecoadmin give <player> <amount>` - Give a player some money.
+* `/ecoadmin take <player> <amount>` - Take some money from a player.
+* `/ecoadmin set <player> <amount>` - Set a player's balance to a new number.
+
+Aliases:
+* /eco
+
+Permissions:
+* `saneeconomy.admin` - Administrate the economy.
