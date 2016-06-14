@@ -35,4 +35,16 @@ Aliases:
 * /eco
 
 Permissions:
-* `saneeconomy.admin` - Administrate the economy.
+* `saneeconomy.ecoadmin` - Administrate the economy.
+
+## /saneeconomy
+Various admin commands for SaneEconomy.
+
+Usage:
+* `/saneeconomy reload-database` - Reload the economy database from the disk or database server.
+
+Aliases:
+* /saneeco
+
+Permissions:
+* `saneeconomy.admin` - Administrate the plugin.
