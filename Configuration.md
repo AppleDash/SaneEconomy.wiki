@@ -3,8 +3,17 @@ There are several configuration sections, some of which have several subsections
 ## backend
 The data storage backend we're using.
 
+Flatfile requires little to no configuration but is unlikely to be transferable between different servers/machines, and can be slow with lots of users.
+
+MySQL requires (obviously) a MySQL database, but performs much better and is easy to move to another server/machine.
+
 ### Subsections
-* `type` - The backend type. Currently only 'flatfile' is supported.
+* `type` - The backend type. Can be 'flatfile' or 'mysql'
+* `host` - If we're using MySQL, this is the database host.
+* `port` - If we're using MySQL, this is the database port. Default is 3306.
+* `database` - If we're using MySQL, this is the database name.
+* `username` - If we're using MySQL, this is the database username.
+* `password` - If we're using MySQL, this is the database password.
 
 ## currency
 Information about the virtual currency we're using.
