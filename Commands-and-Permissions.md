@@ -48,3 +48,15 @@ Aliases:
 
 Permissions:
 * `saneeconomy.admin` - Administrate the plugin.
+
+## /balancetop
+Show the players on the server who have the most money.
+
+Usage:
+* `/balancetop` - Show the players on the server who have the most money.
+
+Aliases:
+* /baltop
+
+Permissions:
+* `saneeconomy.balancetop` - Show the top balances.
