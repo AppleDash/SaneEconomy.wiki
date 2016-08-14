@@ -18,7 +18,7 @@ MySQL requires (obviously) a MySQL database, but performs much better and is eas
 ## old-backend
 This is the same as `backend`, except if this is defined, data will be converted from the backend defined here to the backend defined in the `backend` section.
 
-This section is automatically deleted after conversion takes place, so that 
+This section is automatically deleted after conversion takes place, so that conversion is only performed once.
 
 ## currency
 Information about the virtual currency we're using.
