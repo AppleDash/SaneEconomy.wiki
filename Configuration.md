@@ -45,3 +45,9 @@ Information about the server's economy.
 
 ## debug
 There are no subsections for this value. Set it to true to enable debugging. This consists of more verbose logging and automatic restoring of the default config on every plugin reload.
+
+## log-transactions
+If true, transactions will be logged to the database specified in `logger-database`.
+
+## logger-database
+Database to log transactions to. Same subsections as MySQL database at the top of this page.
