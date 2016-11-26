@@ -43,6 +43,7 @@ Information about the server's economy.
 
 ### Subsections
 * `start-balance` - If this is present and greater than 0, this amount will be given to new players upon their first join.
+* `notify-start-balance` - If this is present and false, players will not be sent a message upon receiving their starting balance.
 
 ## debug
 There are no subsections for this value. Set it to true to enable debugging. This consists of more verbose logging and automatic restoring of the default config on every plugin reload.
@@ -51,4 +52,4 @@ There are no subsections for this value. Set it to true to enable debugging. Thi
 If true, transactions will be logged to the database specified in `logger-database`.
 
 ## logger-database
-Database to log transactions to. Same subsections as MySQL database at the top of this page.
+Database to log transactions to. Same subsections as MySQL database at the top of this page. Uses a different table name than the main data, so the same MySQL database can be used.
