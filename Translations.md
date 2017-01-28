@@ -1,0 +1,1 @@
+This plugins supports most messages being translated to other languages. Check out `translations.yml` in the plugin's data folder for more information.
