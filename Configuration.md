@@ -48,6 +48,7 @@ Information about the server's economy.
 ### Subsections
 * `start-balance` - If this is present and greater than 0, this amount will be given to new players upon their first join.
 * `notify-start-balance` - If this is present and false, players will not be sent a message upon receiving their starting balance.
+* `server-account` - If this is present, the account with this name will appear to have an infinite balance to anything using the API. Use with caution, and **do not set this to the name of a player**.
 
 ## debug
 There are no subsections for this value. Set it to true to enable debugging. This consists of more verbose logging and automatic restoring of the default config on every plugin reload.
