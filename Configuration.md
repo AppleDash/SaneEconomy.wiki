@@ -18,6 +18,7 @@ MySQL requires (obviously) a MySQL database, but performs much better and is eas
 * `username` - If we're using MySQL, this is the database username.
 * `password` - If we're using MySQL, this is the database password.
 * `table_prefix` - If we're using MySQL, the names of all database tables will be prefixed with this string.
+* `useSsl` - If we're using MySQL, whether to use SSL or not. Default is false.
 
 ## old-backend
 This is the same as `backend`, except if this is defined, data will be converted from the backend defined here to the backend defined in the `backend` section.
