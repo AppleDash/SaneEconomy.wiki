@@ -36,7 +36,7 @@ Information about the virtual currency we're using.
     - `plural` - Plural form of the name. Example: "dollars"
 * `format` - Format of displayed amounts in the currency. The default is fine. For advanced users, see [here](https://docs.oracle.com/javase/7/docs/api/java/text/DecimalFormat.html).
 * `grouping` - Grouping of displayed amounts in the currency. Default is 0, so amounts will look like `1000000`. If you want a reasonable value, try 3. This will make amounts look like `1,000,000`.
-* `balance-format` - How the balance is displayed. Default is '{amount} {currency name}`, but if you want to change it to something like `${amount}`, you would set this to `${1}`.
+* `balance-format` - How the balance is displayed. Default is `{amount} {currency name}`, but if you want to change it to something like `${amount}`, you would set this to `${1}`.
 ## chat
 Information about chat messages sent by the plugin.
 
