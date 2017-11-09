@@ -62,3 +62,6 @@ If true, transactions will be logged to the database specified in `logger-databa
 
 ## logger-database
 Database to log transactions to. Same subsections as MySQL database at the top of this page. Uses a different table name than the main data, so the same MySQL database can be used.
+
+## multi-server-sync
+Experimental multiserver sync support. This will probably cause balance updates to immediately show up across your BungeeCord network.
