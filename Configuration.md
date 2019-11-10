@@ -5,13 +5,11 @@ The data storage backend we're using.
 
 JSON requires little to no configuration, is transferable between different machines, but is slow.
 
-Flatfile ~~requires little to no configuration but is unlikely to be transferable between different servers/machines, and can be slow with lots of users.~~ is deprecated. It has many problems and you shouldn't use it. JSON is the new default.
-
 MySQL requires (obviously) a MySQL database, but performs much better and is easy to move to another server/machine.
 
 ### Subsections
-* `type` - The backend type. Can be 'json', 'flatfile', or 'mysql'
-* `file` - If we're using JSON or Flatfile, this is a relative path (to the plugin's data folder) where the database is stored.
+* `type` - The backend type. Can be 'json' or 'mysql'
+* `file` - If we're using JSON, this is a relative path (to the plugin's data folder) where the database is stored.
 * `host` - If we're using MySQL, this is the database host.
 * `port` - If we're using MySQL, this is the database port. Default is 3306.
 * `database` - If we're using MySQL, this is the database name.
